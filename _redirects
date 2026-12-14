@@ -1,1 +1,3 @@
 /substack-feed  https://jolinemcg.substack.com/feed  200
+/blog       /insights.html  301!
+/blog.html  /insights.html  301!
